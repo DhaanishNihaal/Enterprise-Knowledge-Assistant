@@ -1,0 +1,9 @@
+fastapi
+sqlalchemy
+alembic
+motor
+pymongo
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic-settings
+uvicorn

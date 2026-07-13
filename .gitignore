@@ -1,8 +1,17 @@
+# AI Service
+ai/.venv/
+ai/ai_venv/
+ai/.env
+ai/logs/*
+!ai/logs/.gitkeep
+ai/chroma/
+
 # Python / Backend
 **/__pycache__/
 **/*.py[cod]
 **/*$py.class
 backend/.venv/
+backend/backend_venv/
 backend/.env
 backend/logs/*
 !backend/logs/.gitkeep
@@ -10,12 +19,6 @@ backend/uploads/*
 !backend/uploads/.gitkeep
 backend/exports/*
 !backend/exports/.gitkeep
-
-# AI Service
-ai/.venv/
-ai/.env
-ai/logs/*
-!ai/logs/.gitkeep
 
 # Frontend
 frontend/node_modules/

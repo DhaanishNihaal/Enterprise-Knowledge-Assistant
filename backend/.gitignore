@@ -9,6 +9,7 @@ __pycache__/
 # Environments
 .env
 .venv
+backend_venv/
 env/
 venv/
 ENV/
