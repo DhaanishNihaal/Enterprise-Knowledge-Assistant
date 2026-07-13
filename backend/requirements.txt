@@ -7,3 +7,7 @@ python-jose[cryptography]
 passlib[bcrypt]
 pydantic-settings
 uvicorn
+python-multipart
+email-validator
+asyncpg
+psycopg[binary]
